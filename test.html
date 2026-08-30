@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Blog layout test</title>
+	<link rel="stylesheet" href="css/styles.css?v=20260820">
+	<script src="scripts/script.js?v=20260821" defer></script>
+	<style>
+		body {
+			max-width: none;
+		}
+
+		.layout {
+			display: flex;
+			flex-wrap: wrap;
+			gap: 1.5rem;
+			padding: 1rem;
+		}
+
+		.header {
+			flex: 0 0 100%;
+		}
+
+		.sidebar-right #site-menu {
+			position: static;
+		}
+
+		.content p {
+            max-width: 60ch;
+		}
+
+		.blog-excerpt {
+			flex: 1 1 12rem;
+			min-width: 12rem;
+		}
+
+		.content {
+			flex: 2 1 28rem;
+			min-width: 28rem;
+		}
+
+        .sidebar-right {
+            display: flex;
+            flex-direction: column;
+			flex: 1 1 12rem;
+			min-width: 12rem;
+        }
+
+	</style>
+</head>
+
+<body>
+	<div class="layout">
+	<header class="header">
+		<h1>What do you mean that this is just a test blog?</h1>
+		<small>Blog date</small>
+	</header>
+
+	<section class="blog-excerpt">
+		<p class="blog-excerpt">Blog's excerpt/subtitle</p>
+        <hr>
+		<ul>
+			<li>Blog's headings</li>
+			<li>Blog's headings</li>
+			<li>Blog's headings</li>
+			<li>Blog's headings</li>
+			<li>Blog's headings</li>
+			<li>Blog's headings</li>
+		</ul>
+	</section>
+
+	<main class="content">
+		<p>Suspendisse leo. Praesent turpis justo...</p>
+		<p>Pellentesque tincidunt, dolor eu dignissim...</p>
+		<p>Quisque pellentesque metus ac quam...</p>
+	</main>
+
+	<nav class="sidebar-right">
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+        <button id="theme-mode" type="button" aria-label="Theme: auto">Theme: Auto</button>
+	</nav>
+</div>
+</body>
+</html>

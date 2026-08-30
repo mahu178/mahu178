@@ -1,8 +1,8 @@
 @import url('https://fonts.googleapis.com/css2?family=Anybody:ital,wdth,wght@0,50..75,600..700;1,50..75,600..700&family=Familjen+Grotesk:ital,wght@0,400..700;1,400..700&display=swap');
 
 :root {
-	--fontHead: 'Anybody', 'Arial Narrow', 'Roboto Condensed', 'Inter Tight', 'Nimbus Sans', 'Helvetica Neue', sans-serif;
-	--fontMain: 'Familjen Grotesk', system-ui, -apple-system, sans-serif;
+	--fontHead: 'Anybody', 'Arial Narrow', 'Roboto Condensed', 'Inter Tight', 'Nimbus Sans Condensed', 'Arial Nova', 'Nimbus Sans', 'Helvetica Neue', Arial, Inter, Roboto, sans-serif;
+	--fontMain: 'Familjen Grotesk', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
 }
 
 /* @link https://utopia.fyi/type/calculator?c=204,20,1.067,1000,20,1.333,4,1,&s=0.75,1.5|2|3|4|6,s-l&g=xs,l,l,12 */
@@ -20,7 +20,6 @@ body {
 	font-size: var(--step-0);
 	background-color: var(--bg);
 	color: var(--text);
-	max-width: 55ch;
 	margin: auto;
 }
 
@@ -82,12 +81,8 @@ a#home {
 }
 
 header {
-	background-color: var(--acc-lc);
 	display: flex;
-	flex-flow: row;
-	justify-content: space-between;
-	align-items: center;
-	padding: 0.5ch 1ch;
+	flex-flow: column;
 	position: relative;
 	border-bottom: solid var(--acc-hc);
 }
@@ -104,10 +99,10 @@ header {
 	border-bottom: solid var(--acc-hc);
 }
 
-#site-menu a, #site-menu button {
-	color: var(--text);
-	background-color: transparent;
-	margin: auto 1ch;
+hr {
+	border: none;
+	border-top: solid var(--acc-hc);
+	margin: 1ch 0;
 }
 
 button {
@@ -121,10 +116,6 @@ button {
 button#theme-mode {
 	border: none;
 	text-decoration: underline;
-}
-
-#site-menu[hidden] {
-	display: none;
 }
 
 ::selection {

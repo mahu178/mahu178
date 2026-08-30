@@ -32,10 +32,12 @@ if (menuToggle && menu) {
     });
 }
 
-themeButton.addEventListener('click', () => {
-    themeIndex = (themeIndex + 1) % themes.length;
-    setTheme();
-});
+if (themeButton) {
+    themeButton.addEventListener('click', () => {
+        themeIndex = (themeIndex + 1) % themes.length;
+        setTheme();
+    });
+}
 
 systemTheme.addEventListener('change', () => {
     if (themes[themeIndex] === 'auto') {
@@ -43,4 +45,4 @@ systemTheme.addEventListener('change', () => {
     }
 });
 
-setTheme();
+if (themeButton) setTheme();

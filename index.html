@@ -6,7 +6,6 @@
 	<title>mahu178</title>
 	<meta name="viewport" content="width=device-width" />
     <link rel="stylesheet" href="css/styles.css?v=20260821" />
-	<link rel="icon" type="image/png" href="images/favicon.png" />
 	<meta name="description" content="MÈO MÈO on the internet <<vine boom sound effect>>" />
 	<meta name="keywords" content="portfolio, projects, contact, about me" />
     <script src="scripts/script.js?v=20260821" defer></script>
@@ -32,17 +31,24 @@
             background-color: var(--bg);
         }
 
-        h1 {
-            font-size: min(45vw, 70vh);
-            font-stretch: 50%;
-            font-weight: 600;
-            font-style: italic;
-            line-height: 10%;
-            background: transparent;
+        .logo-section {
+            position: fixed;
+            left: 0;
+            bottom: 0;
+            z-index: 0;
+            width: 100vw;
             animation: DropIn 0.5s ease-out;
         }
 
+        .logo-section img {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
         main {
+            position: relative;
+            z-index: 1;
             display: flex;
             flex-direction: column;
             justify-content: center;
@@ -118,8 +124,8 @@
 
 <body>
 	<main>
-		<div class="logo-section">
-			<h1>mahu178</h1>
+		<div class="logo-section" aria-hidden="true">
+			<img src="images\svgmahu.svg">
 		</div>
 		<nav>
 			<a href="about.html">About</a> • <a href="projects.html">Projects</a> • <a href="blog.html">Blog</a> • <a href="contact.html">Contact</a>
